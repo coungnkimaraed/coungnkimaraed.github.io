@@ -1,0 +1,835 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>烈火年代公媳_养肥吃肉_年代文家庭群像</title>
+<meta name="description" content="烈火年代公媳养肥吃肉主题站，聚焦年代家庭群像、长辈故事、烟火生活与人物关系，呈现温度与细节。">
+<meta name="keywords" content="烈火,年代公媳,养肥吃肉,年代文,家庭群像,人物故事,烟火日常">
+<meta name="author" content="烈火年代公媳">
+<meta property="og:title" content="烈火年代公媳_养肥吃肉_年代文家庭群像">
+<meta property="og:description" content="烈火年代公媳养肥吃肉主题站，聚焦年代家庭群像、长辈故事、烟火生活与人物关系，呈现温度与细节。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#b53a2e;
+  --brand-dark:#8c2a21;
+  --accent:#d98b2b;
+  --ink:#2b2622;
+  --ink-soft:#5a5148;
+  --paper:#fbf7f1;
+  --paper-2:#f3ece1;
+  --line:#e3d7c7;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(70,45,25,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Songti SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin:0 auto}
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,247,241,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand-dark)}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;
+  box-shadow:0 6px 14px rgba(181,58,46,.28);
+}
+.nav-toggle{
+  display:none;background:var(--white);border:1px solid var(--line);
+  border-radius:10px;padding:8px 12px;font-size:.95rem;color:var(--ink);cursor:pointer;
+}
+.nav-list{display:flex;align-items:center;gap:6px;list-style:none;margin:0;padding:0}
+.nav-list a{
+  display:inline-block;padding:8px 12px;border-radius:9px;color:var(--ink-soft);
+  font-size:.95rem;transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus{background:var(--paper-2);color:var(--brand-dark);text-decoration:none}
+.nav-list a.active{background:var(--brand);color:#fff}
+/* 主视觉 */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1100px 500px at 80% -10%,#f6e2c8 0%,transparent 60%),
+             linear-gradient(180deg,#fbf7f1 0%,#f4ebdd 100%);
+  padding:64px 0 56px;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:6px 14px;font-size:.85rem;color:var(--brand-dark);margin-bottom:16px;
+}
+.hero h1{font-size:clamp(1.8rem,3.6vw,2.85rem);line-height:1.3;margin:0 0 16px;letter-spacing:1px}
+.hero h1 .hl{color:var(--brand)}
+.hero p.lead{font-size:1.02rem;color:var(--ink-soft);margin:0 0 26px;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:12px 22px;border-radius:11px;font-size:.98rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(181,58,46,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{background:var(--paper-2);transform:translateY(-2px);text-decoration:none}
+.hero-media{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:6px solid #fff;background:#fff;
+}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-caption{
+  position:absolute;left:14px;bottom:14px;right:14px;
+  background:rgba(43,38,34,.62);color:#fff;border-radius:12px;
+  padding:10px 14px;font-size:.88rem;backdrop-filter:blur(6px);
+}
+/* 统计条 */
+.stats{
+  background:var(--brand);color:#fff;border-radius:18px;margin:-26px auto 0;
+  position:relative;z-index:5;width:min(1180px,92vw);
+  display:grid;grid-template-columns:repeat(4,1fr);
+  box-shadow:0 16px 34px rgba(140,42,33,.28);
+}
+.stats div{padding:22px 14px;text-align:center;border-right:1px solid rgba(255,255,255,.18)}
+.stats div:last-child{border-right:0}
+.stats b{display:block;font-size:1.5rem;letter-spacing:1px}
+.stats span{font-size:.86rem;opacity:.88}
+/* 区块 */
+section{padding:64px 0}
+.section-head{max-width:760px;margin-bottom:34px}
+.section-tag{color:var(--accent);font-weight:700;font-size:.9rem;letter-spacing:2px}
+.section-head h2{font-size:clamp(1.45rem,2.6vw,2rem);margin:8px 0 12px;letter-spacing:.5px}
+.section-head p{color:var(--ink-soft);margin:0}
+/* 卡片网格 */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#d4bfa5}
+.card-thumb{overflow:hidden;background:#eee}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.card-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card-body h3{margin:0;font-size:1.08rem}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.tag{
+  align-self:flex-start;background:var(--paper-2);color:var(--brand-dark);
+  font-size:.78rem;padding:3px 10px;border-radius:999px;border:1px solid var(--line);
+}
+.card-actions{margin-top:auto;display:flex;align-items:center;gap:10px;padding-top:8px}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:6px;
+  background:transparent;border:1px solid var(--line);border-radius:999px;
+  padding:6px 12px;font-size:.84rem;color:var(--ink-soft);cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+  font-family:inherit;
+}
+.icon-btn:hover{background:var(--paper-2);color:var(--brand-dark);border-color:#d4bfa5}
+.icon-btn.liked{background:#fdeae7;color:var(--brand);border-color:#f0bdb6}
+.icon-btn.saved{background:#f3f7ee;color:#4c7a3a;border-color:#c8dabf}
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px;align-items:center}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:8px 16px;font-size:.9rem;color:var(--ink-soft);cursor:pointer;
+  font-family:inherit;transition:all .2s;
+}
+.chip:hover{border-color:#d4bfa5;color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-wrap{margin-left:auto;display:flex;gap:8px}
+.search-wrap input{
+  padding:9px 14px;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.92rem;background:#fff;color:var(--ink);min-width:0;
+}
+.search-wrap input:focus{border-color:var(--brand);outline:none}
+/* 人物 */
+.people{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.person{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  text-align:center;padding:24px 18px;transition:transform .22s,box-shadow .22s;
+}
+.person:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.person img{
+  width:96px;height:96px;border-radius:50%;object-fit:cover;margin:0 auto 14px;
+  border:3px solid var(--paper-2);
+}
+.person h3{margin:0 0 4px;font-size:1.02rem}
+.person .role{color:var(--accent);font-size:.84rem;font-weight:600}
+.person p{font-size:.9rem;color:var(--ink-soft);margin:10px 0 0}
+/* 时间线 */
+.timeline{position:relative;padding-left:26px;margin:0;list-style:none}
+.timeline::before{
+  content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));
+}
+.timeline li{position:relative;padding:0 0 26px 18px}
+.timeline li::before{
+  content:"";position:absolute;left:-25px;top:7px;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline h3{margin:0 0 6px;font-size:1.03rem}
+.timeline .when{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:1px}
+.timeline p{margin:6px 0 0;color:var(--ink-soft);font-size:.94rem}
+/* 双栏 */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow);border:5px solid #fff}
+.split h2{font-size:clamp(1.4rem,2.4vw,1.9rem);margin:6px 0 14px}
+.split p{color:var(--ink-soft)}
+.quote{
+  border-left:4px solid var(--accent);background:#fff;padding:16px 20px;
+  border-radius:0 12px 12px 0;margin:20px 0;color:var(--ink);font-size:.96rem;
+  box-shadow:0 6px 18px rgba(120,90,60,.08);
+}
+/* FAQ */
+.faq{display:grid;gap:12px;max-width:880px}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:16px 20px;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:12px;align-items:center;font-family:inherit;
+}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px}
+.faq-a p{margin:0 0 16px;color:var(--ink-soft);font-size:.94rem}
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(120deg,var(--brand),#c9552f 55%,var(--accent));
+  color:#fff;border-radius:22px;padding:44px 32px;text-align:center;
+  box-shadow:0 18px 40px rgba(181,58,46,.24);
+}
+.subscribe h2{margin:0 0 10px;font-size:clamp(1.4rem,2.5vw,1.9rem)}
+.subscribe p{margin:0 auto 22px;max-width:46em;opacity:.94;font-size:.96rem}
+.subscribe form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.subscribe input{
+  padding:12px 18px;border-radius:11px;border:0;min-width:260px;max-width:100%;
+  font-family:inherit;font-size:.95rem;color:var(--ink);
+}
+.subscribe .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none}
+.subscribe .btn-primary:hover{background:#fff5ec}
+.subscribe .msg{font-size:.88rem;margin-top:12px;min-height:1.4em;opacity:.95}
+/* 页脚 */
+footer{background:#332b25;color:#e8ddcf;padding:52px 0 28px;margin-top:40px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+footer h3{color:#fff;font-size:1rem;margin:0 0 14px}
+footer p,footer li{font-size:.9rem;color:#c9bcab;line-height:1.9}
+footer ul{list-style:none;margin:0;padding:0}
+footer a{color:#e8ddcf}
+footer a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:18px;
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.84rem;color:#a89a89;
+}
+/* 浮动按钮 */
+.to-top{
+  position:fixed;right:18px;bottom:22px;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(181,58,46,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#332b25;color:#fff;padding:11px 20px;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .people{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav-list{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:8px 12px;gap:2px;
+    box-shadow:0 14px 26px rgba(70,45,25,.12);
+  }
+  .nav-list.open{display:flex}
+  .topbar-inner{position:relative}
+  .stats{grid-template-columns:repeat(2,1fr);margin-top:0;border-radius:0;width:100%}
+  .stats div:nth-child(2){border-right:0}
+  .stats div:nth-child(1),.stats div:nth-child(2){border-bottom:1px solid rgba(255,255,255,.18)}
+  section{padding:46px 0}
+  .cards{grid-template-columns:1fr}
+  .search-wrap{margin-left:0;width:100%}
+  .search-wrap input{flex:1}
+  .hero{padding:44px 0 40px}
+}
+@media (max-width:480px){
+  .people{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .btn{width:100%;justify-content:center}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"烈火年代公媳",
+  "alternateName":"烈火年代公媳_养肥吃肉",
+  "url":"https://example.com/",
+  "description":"烈火年代公媳养肥吃肉主题站，聚焦年代家庭群像、长辈故事、烟火生活与人物关系。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"烈火年代公媳编辑部"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a class="logo" href="#top" aria-label="烈火年代公媳 首页">
+      <span class="logo-mark" aria-hidden="true">烈</span>
+      <span>烈火年代公媳</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">☰ 目录</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#story">故事主线</a></li>
+        <li><a href="#corner">作品角落</a></li>
+        <li><a href="#people">人物志</a></li>
+        <li><a href="#timeline">时间线</a></li>
+        <li><a href="#faq">问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">年代家庭群像 · 烟火人间</span>
+        <h1 id="heroTitle"><span class="hl">烈火</span>年代公媳：把<span class="hl">养肥吃肉</span>的朴素心愿，写成一家人的四季</h1>
+        <p class="lead">
+          这不是一份冷冰冰的设定表，而是一段围绕「烈火年代公媳」与「养肥吃肉」展开的家庭长卷。灶膛里跳着火，院子里晾着腊味，两代人的分寸感在锅碗瓢盆之间慢慢磨合。我们把人物、家规、节气与心气，一件件摊开来讲。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#story">阅读故事主线</a>
+          <a class="btn btn-ghost" href="#corner">浏览作品角落</a>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=70"
+             alt="烈火年代公媳主题意象：清晨灶台上升起的炊烟与老院木门" width="1200" height="900" loading="eager">
+        <figcaption class="hero-caption">清晨五点，灶火先醒，人也跟着醒了。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats" role="region" aria-label="内容数据概览">
+    <div><b>4</b><span>核心人物</span></div>
+    <div><b>12</b><span>章节主线</span></div>
+    <div><b>5</b><span>烟火主题</span></div>
+    <div><b>2026</b><span>年度更新</span></div>
+  </div>
+
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">STORY</span>
+        <h2 id="storyTitle">故事主线：一炉烈火，两代人的家门</h2>
+        <p>
+          「烈火年代公媳」的底色，是灶火与人情同时滚烫的年代感。这里没有夸张的冲突，只有日复一日的相处——谁先添柴、谁后收碗、谁在门口多站了一会儿。所谓「养肥吃肉」，说的也是这份朴素的盼头：把日子过得结实，把身体养得有力气。
+        </p>
+      </div>
+      <div class="split">
+        <div>
+          <h2>从一声锅盖响开始的日常</h2>
+          <p>
+            故事开始于一个寻常的冬晨。院子里结着薄霜，灶间的柴火噼啪作响。公公把最粗的柴架在下面，儿媳把细枝塞进缝隙，火舌蹿起来的一刻，两个人的手都停了一下。这是一家人的默契，也是「烈火年代公媳」关系里最要紧的第一课：不抢着说话，先把火看好。
+          </p>
+          <p>
+            「养肥吃肉」在这里并不是什么粗朴的愿望清单，而是一种生活节律。春天腌菜、夏天晒豆、秋天囤柴、冬天炖肉，一年四季的收获都围着灶台转。谁来掌勺，谁负责看火，谁在饭后把碗摞得整整齐齐，这些细碎的分工，构成了家庭关系最稳定的骨架。
+          </p>
+          <blockquote class="quote">
+            「火要旺，人要稳。火旺了饭才香，人稳了家才久。」这是老人常挂在嘴边的一句话，也是全书反复回响的注脚。
+          </blockquote>
+        </div>
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=70"
+             alt="烈火年代公媳故事场景：柴火灶上的一锅炖肉冒起热气" width="900" height="700" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="corner" aria-labelledby="cornerTitle" style="background:var(--paper-2)">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">GALLERY</span>
+        <h2 id="cornerTitle">作品角落：按主题挑选你感兴趣的一篇</h2>
+        <p>
+          这里收拢了与「烈火年代公媳」「养肥吃肉」相关的短篇与片段。可以按标签筛选，也可以直接搜索关键词。点击点赞和收藏，状态会留在当前页面里。
+        </p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="灶台">灶台烟火</button>
+        <button class="chip" data-filter="节气">四季节气</button>
+        <button class="chip" data-filter="人物">人物相处</button>
+        <button class="chip" data-filter="家规">家规分寸</button>
+        <div class="search-wrap">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索作品</label>
+          <input id="searchInput" type="search" placeholder="搜索：腊味 / 守岁 / 添柴…" aria-label="搜索作品">
+          <button class="btn btn-ghost" id="searchBtn" type="button">筛选</button>
+        </div>
+      </div>
+
+      <div class="cards" id="cardList">
+        <article class="card" data-cat="灶台" data-key="灶台 添柴 铁锅 养肥吃肉 冬晨">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=800&q=70"
+                 alt="烈火年代公媳灶台烟火：铁锅翻炒腊肉与蒜苗" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">灶台烟火</span>
+            <h3>第一把柴</h3>
+            <p>冬晨的灶膛最认人。谁添的柴、谁扇的风、火苗窜得高不高，老人心里都有一杆秤。这一篇写「烈火年代公媳」最初的磨合，也写「养肥吃肉」最早的由来。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button">👍 <span class="num">128</span></button>
+              <button class="icon-btn save" type="button">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="节气" data-key="节气 春分 腌菜 晒豆 养肥吃肉">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70"
+                 alt="烈火年代公媳四季节气：院子里的竹匾晾晒豆角与辣椒" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">四季节气</span>
+            <h3>春分晒豆记</h3>
+            <p>春分前后，院子里摆开三只竹匾。豆角要晒到半干，辣椒要晒到脆响。儿媳觉得麻烦，公公只说一句：「晒透了才香。」这句家常话，后来成了家规的注脚。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button">👍 <span class="num">96</span></button>
+              <button class="icon-btn save" type="button">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="人物" data-key="人物 相处 公媳 分寸 沉默 养肥吃肉">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=70"
+                 alt="烈火年代公媳人物相处：两代人围坐木桌分食一锅热汤" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">人物相处</span>
+            <h3>隔着一口锅的距离</h3>
+            <p>「烈火年代公媳」之间最好的相处，往往不是把话说完，而是留半句在心里。这一篇写那些没有说出口的体谅：饭吃八分饱，话讲七分满，剩下三分交给时间。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button">👍 <span class="num">154</span></button>
+              <button class="icon-btn save" type="button">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="家规" data-key="家规 分寸 守岁 熬夜 养肥吃肉">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1504805572947-34fad45aed93?auto=format&fit=crop&w=800&q=70"
+                 alt="烈火年代公媳家规分寸：老屋木门与门前一盏暖黄灯" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">家规分寸</span>
+            <h3>门灯与门规</h3>
+            <p>老屋门口那盏灯，入夜必亮。谁最后回家，谁负责关灯，这是写在墙上的规矩。看似简单的一件事，却让「烈火年代公媳」的相处有了可循的秩序。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button">👍 <span class="num">71</span></button>
+              <button class="icon-btn save" type="button">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="灶台" data-key="灶台 炖肉 铁锅 养肥吃肉 冬天">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=70"
+                 alt="烈火年代公媳灶台烟火：大铁锅里慢炖的红烧肉咕嘟作响" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">灶台烟火</span>
+            <h3>养肥吃肉的正经事</h3>
+            <p>「养肥吃肉」听起来直白，做起来却讲究。肉要选对部位，火要先大后小，收汁时不能走神。这一篇把一锅肉从头到尾说清楚，也把一家人的耐心说清楚。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button">👍 <span class="num">203</span></button>
+              <button class="icon-btn save" type="button">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="节气" data-key="节气 冬至 守岁 腊味 养肥吃肉">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=800&q=70"
+                 alt="烈火年代公媳冬至守岁：屋檐下挂起的腊味与风干的香肠" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">四季节气</span>
+            <h3>冬至这一晚</h3>
+            <p>冬至日短，夜里格外安静。灶上炖着骨汤，案板切着白菜，一家人守着火等最后一笼馒头熟。这一晚的话题总是很轻，却让人记很久。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button">👍 <span class="num">88</span></button>
+              <button class="icon-btn save" type="button">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="emptyTip" style="display:none;color:var(--ink-soft);margin-top:18px">没有找到匹配的内容，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <section id="people" aria-labelledby="peopleTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">CAST</span>
+        <h2 id="peopleTitle">人物志：四位把日子过明白的人</h2>
+        <p>「烈火年代公媳」的重心从来在人身上。以下四位的性格与习惯，是整个故事最稳定的支点。</p>
+      </div>
+      <div class="people">
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=70" alt="烈火年代公媳人物：沉稳寡言的公公形象" width="300" height="300" loading="lazy">
+          <h3>老周头</h3>
+          <div class="role">公公 · 看火的人</div>
+          <p>话少、手稳，一辈子认准「火候」二字。最见不得人浪费柴火，也最见不得人饿着肚子出门。</p>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=70" alt="烈火年代公媳人物：干练勤快的儿媳形象" width="300" height="300" loading="lazy">
+          <h3>秀兰</h3>
+          <div class="role">儿媳 · 掌勺的人</div>
+          <p>手脚麻利，记性好，一斤肉能做出三种味道。嘴上不饶人，心里却把每个人的忌口记得清楚。</p>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=70" alt="烈火年代公媳人物：踏实寡言的丈夫形象" width="300" height="300" loading="lazy">
+          <h3>周明</h3>
+          <div class="role">儿子 · 跑腿的人</div>
+          <p>两头传话的中间人，擅长在父亲与妻子之间寻找平衡点。柴、盐、酱、醋，都是他拎回来的。</p>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=300&q=70" alt="烈火年代公媳人物：爱问问题的孩子形象" width="300" height="300" loading="lazy">
+          <h3>小满</h3>
+          <div class="role">孙辈 · 打下手的人</div>
+          <p>负责剥蒜、递碗、看好火边的小水壶。问题特别多，也特别容易记住大人没说完的话。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="tlTitle" style="background:var(--paper-2)">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">TIMELINE</span>
+        <h2 id="tlTitle">时间线：一年四季，一炉不灭的火</h2>
+        <p>把「烈火年代公媳」「养肥吃肉」放进时间刻度里，会发现它的节奏其实很慢，也很稳。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="when">正月初一 · 起火</span>
+          <h3>新年第一把火</h3>
+          <p>天没亮，老周头就把灶火点起来了。锅里的水先滚，再下饺子。秀兰进门时，灶间已经暖烘烘的，她没说什么，只是把围裙系得比往常快。</p>
+        </li>
+        <li>
+          <span class="when">清明前后 · 晾晒</span>
+          <h3>竹匾铺满院子</h3>
+          <p>豆角、萝卜条、红辣椒依次摊开。小满蹲在边上数辣椒，数到一半跑开去追鸡。老人叹口气，把竹匾往阴凉处挪半尺。</p>
+        </li>
+        <li>
+          <span class="when">盛夏 · 守火</span>
+          <h3>最热的一天也要开灶</h3>
+          <p>屋里闷热，火却不能停。秀兰把袖子挽得高高的，一边炒菜一边扇风。老周头搬了个小凳坐在门口，一言不发地看着。</p>
+        </li>
+        <li>
+          <span class="when">中秋 · 分肉</span>
+          <h3>一块肉分四份</h3>
+          <p>「养肥吃肉」在这一天最有仪式感。肉切成四份，大小清清楚楚。周明笑着说自己那块最小，老周头却把自己的推过去半个。</p>
+        </li>
+        <li>
+          <span class="when">腊月 · 备年</span>
+          <h3>屋檐下挂满腊味</h3>
+          <p>腊肉、香肠、咸鱼，一串串排开。风一吹，整个院子都是香的。这一年终于有了具体的形状：可以吃，可以存，可以带到明年。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">FAQ</span>
+        <h2 id="faqTitle">常见问答</h2>
+        <p>关于「烈火年代公媳」与「养肥吃肉」这个主题，读者最常问的几件事。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">「烈火年代公媳」这个主题的核心是什么？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>核心是两代人在同一屋檐下的分寸与默契。火要有人看，话要有人听，日子要有人搭手。它不强调戏剧化冲突，而是把重点放在日常的分工、习惯与体谅上。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">「养肥吃肉」为什么会被反复提到？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>它是一句朴素的生活愿望，也是一种成就感。把家人养得有力气、把一年的辛苦变成桌上的热菜，是这个家庭最实在的收获。反复提及，是因为它串起了四季的劳作与期待。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面里的作品可以按什么方式浏览？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以按标签筛选：灶台烟火、四季节气、人物相处、家规分寸；也可以使用搜索框按关键词过滤。点赞与收藏状态会在当前页面保留，方便你回头再看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">这些人物和故事有真实原型吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>人物性格与生活细节取自许多普通家庭的共同经验，再进行整理与提炼。它们呈现的是一种可被辨认的烟火气，而不是对某个具体人物的记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何获取更新提醒？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以在页面底部的订阅区留下邮箱。我们会在新增章节或节气专题上线时发送简短提醒，不会频繁打扰。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="subTitle" style="padding-top:0">
+    <div class="container">
+      <div class="subscribe">
+        <h2 id="subTitle">订阅「烈火年代公媳」更新</h2>
+        <p>新的节气专题、人物番外与灶台笔记上线时，我们会发一封简短邮件。留下邮箱即可，随时可以退订。</p>
+        <form id="subForm">
+          <label for="emailInput" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="请输入你的邮箱" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+        <div class="msg" id="subMsg" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>烈火年代公媳</h3>
+        <p>一个记录年代家庭群像与烟火日常的主题站。我们写火候、写分寸、写「养肥吃肉」这样朴素的愿望，也写那些被时间慢慢焐热的相处方式。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#story">故事主线</a></li>
+          <li><a href="#corner">作品角落</a></li>
+          <li><a href="#people">人物志</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>主题索引</h3>
+        <ul>
+          <li><a href="#corner">灶台烟火</a></li>
+          <li><a href="#corner">四季节气</a></li>
+          <li><a href="#corner">人物相处</a></li>
+          <li><a href="#corner">家规分寸</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li>邮箱：hello@example.com</li>
+          <li>更新日期：2026 年 12 月 3 日</li>
+          <li>内容仅供阅读与交流</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 烈火年代公媳 · 保留所有权利</span>
+      <span>烈火年代公媳 · 养肥吃肉 · 年代文家庭群像</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  if (navToggle) {
+    navToggle.addEventListener('click', function () {
+      var open = navList.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    navList.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        navList.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+
+  // 导航高亮
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  navLinks.forEach(function (link) {
+    link.addEventListener('click', function () {
+      navLinks.forEach(function (l) { l.classList.remove('active'); });
+      link.classList.add('active');
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+  }
+
+  // 点赞 / 收藏
+  document.querySelectorAll('.icon-btn.like').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var num = btn.querySelector('.num');
+      var cur = parseInt(num.textContent, 10) || 0;
+      if (btn.classList.contains('liked')) {
+        btn.classList.remove('liked');
+        num.textContent = Math.max(0, cur - 1);
+      } else {
+        btn.classList.add('liked');
+        num.textContent = cur + 1;
+        showToast('已点赞，感谢你的喜欢');
+      }
+    });
+  });
+
+  document.querySelectorAll('.icon-btn.save').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '🔖 已收藏' : '🔖 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  // 标签筛选 + 搜索
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter() {
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function (card) {
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var okCat = (currentFilter === 'all') || (cat === currentFilter);
+      var okKey = (!q) || key.indexOf(q) !== -1;
+      var show = okCat && okKey;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  if (searchBtn) {
+    searchBtn.addEventListener('click', function () {
+      applyFilter();
+      showToast('已按当前条件筛选');
+    });
+  }
+  if (searchInput) {
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') { e.preventDefault(); applyFilter(); }
+    });
+  }
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function (item) {
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function () {
+      var opened = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', opened ? 'true' : 'false');
+      a.style.maxHeight = opened ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  // 订阅
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  var emailInput = document.getElementById('emailInput');
+  if (subForm) {
+    subForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = (emailInput.value || '').trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) {
+        subMsg.textContent = '邮箱格式似乎不太对，请再确认一下。';
+        return;
+      }
+      subMsg.textContent = '订阅成功，更新提醒将发送至 ' + v + '。';
+      emailInput.value = '';
+      showToast('订阅成功');
+    });
+  }
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 480) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
