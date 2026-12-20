@@ -1,0 +1,886 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>公厕猛民工_公厕保洁岗位_公共厕所运维与保洁员</title>
+<meta name="description" content="公厕猛民工聚焦公共厕所保洁与运维一线，介绍公厕猛民工岗位分工、作业标准、招工渠道、薪酬福利与发展路径，呈现真实的城市公厕服务现场。">
+<meta name="keywords" content="公厕猛民工,公厕保洁,公厕运维,公厕招工,环卫保洁员">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f6e6e;
+  --brand-2:#148c8c;
+  --brand-deep:#0a4c4c;
+  --accent:#e07a3f;
+  --ink:#12232b;
+  --ink-2:#3d525c;
+  --line:#d8e3e5;
+  --bg:#f4faf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(10,76,76,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+.wrap{width:min(100% - 2rem, var(--max));margin-inline:auto}
+
+/* ===== 顶部 ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  box-shadow:0 0 0 4px rgba(20,140,140,.14);
+}
+.logo small{font-size:.68rem;font-weight:600;color:var(--ink-2);letter-spacing:.14em}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  color:var(--brand-deep);font-size:1rem;font-weight:700;
+  padding:.5rem .85rem;border-radius:10px;cursor:pointer;
+}
+.site-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.site-nav a{
+  display:block;padding:.45rem .7rem;border-radius:10px;
+  font-size:.92rem;font-weight:600;color:var(--ink-2);
+  transition:background .25s,color .25s;
+}
+.site-nav a:hover,.site-nav a.active{background:#e3f1f0;color:var(--brand-deep)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    linear-gradient(120deg,rgba(10,76,76,.94),rgba(15,110,110,.86) 55%,rgba(20,140,140,.78)),
+    url("https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1600&q=60") center/cover;
+  color:#eaf6f5;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;
+  padding:4.6rem 0 4rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.85rem,3.4vw,2.85rem);line-height:1.28;margin:0 0 .9rem;
+  letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:#ffd7b3}
+.hero p.lead{font-size:1.02rem;color:#cfe8e6;max-width:34em;margin:0 0 1.5rem}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .22s,box-shadow .22s,background .22s,color .22s;
+}
+.btn-primary{background:var(--accent);color:#2a1206;box-shadow:0 8px 20px rgba(224,122,63,.34)}
+.btn-primary:hover{transform:translateY(-2px);color:#2a1206;box-shadow:0 12px 26px rgba(224,122,63,.42)}
+.btn-ghost{border-color:rgba(234,246,245,.5);color:#eaf6f5}
+.btn-ghost:hover{background:rgba(234,246,245,.14);color:#fff;transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.3rem 1.4rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:#ffd7b3;letter-spacing:.06em;font-weight:700}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stats div span{font-size:.8rem;color:#bfe0de}
+
+/* ===== 通用 section ===== */
+section{padding:3.4rem 0}
+.section-head{margin-bottom:1.9rem;max-width:52em}
+.section-head .kicker{
+  display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:.16em;
+  color:var(--brand);background:#e2f1f0;padding:.28rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.3vw,1.95rem);margin:0 0 .55rem;line-height:1.35}
+.section-head p{margin:0;color:var(--ink-2);font-size:.97rem}
+
+/* ===== 卡片网格 ===== */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.4rem;box-shadow:0 2px 10px rgba(10,76,76,.04);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b7d8d6}
+.card h3{margin:.1rem 0 .5rem;font-size:1.06rem;color:var(--brand-deep);line-height:1.4}
+.card p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.card .tag{
+  display:inline-block;font-size:.72rem;font-weight:700;color:var(--brand);
+  background:#e8f4f3;padding:.18rem .6rem;border-radius:999px;margin-bottom:.6rem;
+}
+
+/* ===== 图文块 ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.split h3{font-size:1.22rem;margin:0 0 .8rem;color:var(--brand-deep)}
+.split p{margin:0 0 .9rem;font-size:.96rem;color:var(--ink-2)}
+.checklist{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.checklist li{position:relative;padding-left:1.6rem;font-size:.93rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);
+  font-weight:900;font-size:.9rem;
+}
+
+/* ===== 岗位筛选 ===== */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .22s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-deep)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  display:flex;gap:.5rem;flex:1;min-width:220px;max-width:420px;margin-left:auto;
+}
+.search-box input{
+  flex:1;padding:.5rem .85rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.88rem;background:var(--card);color:var(--ink);font-family:inherit;
+}
+.search-box input::placeholder{color:#8ba3a8}
+.search-box button{
+  padding:.5rem 1rem;border-radius:999px;border:none;cursor:pointer;
+  background:var(--brand-2);color:#fff;font-weight:700;font-size:.85rem;
+  transition:background .22s;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.job-card .job-meta{
+  display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.9rem;font-size:.78rem;color:var(--ink-2);
+}
+.job-card .job-meta span{background:#eef6f5;border-radius:8px;padding:.22rem .55rem}
+.job-actions{display:flex;gap:.6rem;align-items:center;margin-top:1rem;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.35rem .8rem;font-size:.8rem;font-weight:700;color:var(--ink-2);cursor:pointer;
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand-deep);background:#f2faf9}
+.icon-btn.liked{background:#fdeee2;border-color:#f0b78b;color:#a8501a}
+.icon-btn.saved{background:#e2f1f0;border-color:#96c9c6;color:var(--brand-deep)}
+.empty-note{
+  display:none;padding:1.4rem;border:1px dashed #b7d8d6;border-radius:var(--radius);
+  text-align:center;color:var(--ink-2);font-size:.92rem;background:#fff;
+}
+.empty-note.show{display:block}
+
+/* ===== 数据带 ===== */
+.band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 70%,#1a9a9a);
+  color:#e8f5f4;border-radius:24px;padding:2.4rem 2rem;
+}
+.band .grid-4{gap:1.4rem}
+.band h3{font-size:1.02rem;margin:.4rem 0 .3rem;color:#fff}
+.band p{font-size:.86rem;margin:0;color:#c6e4e2}
+.band .num{font-size:1.8rem;font-weight:800;color:#ffd7b3;line-height:1.2}
+
+/* ===== 时间线 ===== */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:.62rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--brand-2),#cfe4e3);
+}
+.timeline li{position:relative;padding:0 0 1.5rem 2.1rem}
+.timeline li::before{
+  content:"";position:absolute;left:.28rem;top:.55rem;width:.7rem;height:.7rem;
+  border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px #fdeee2;
+}
+.timeline h3{margin:0 0 .3rem;font-size:1rem;color:var(--brand-deep)}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* ===== FAQ ===== */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.96rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q::after{content:"＋";color:var(--accent);font-weight:900;font-size:1.05rem}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  padding:0 1.1rem;font-size:.92rem;color:var(--ink-2);
+}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.05rem}
+
+/* ===== 联系/CTA ===== */
+.cta{
+  background:#fff;border:1px solid var(--line);border-radius:24px;
+  padding:2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta form{display:grid;gap:.7rem}
+.cta input,.cta textarea{
+  width:100%;padding:.65rem .85rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.9rem;background:#fbfefe;color:var(--ink);
+}
+.cta textarea{min-height:90px;resize:vertical}
+.form-note{font-size:.78rem;color:var(--ink-2);margin:0}
+
+/* ===== 页脚 ===== */
+footer{
+  background:#0b2f33;color:#a9cfcd;padding:2.8rem 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h3{color:#e8f5f4;font-size:1rem;margin:0 0 .7rem}
+footer p{font-size:.88rem;margin:0 0 .6rem}
+footer ul{list-style:none;margin:0;padding:0}
+footer ul li{font-size:.87rem;margin-bottom:.45rem}
+footer a{color:#c8e6e4}
+footer a:hover{color:var(--accent)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* ===== 返回顶部 ===== */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:70;
+  width:2.85rem;height:2.85rem;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.05rem;font-weight:800;
+  box-shadow:0 10px 24px rgba(10,76,76,.28);
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:all .28s;
+}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0)}
+#toTop:hover{background:var(--brand-deep)}
+
+/* ===== Toast ===== */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,16px);
+  background:#0b2f33;color:#eaf6f5;padding:.62rem 1.1rem;border-radius:999px;
+  font-size:.86rem;font-weight:600;box-shadow:0 12px 28px rgba(11,47,51,.3);
+  opacity:0;visibility:hidden;transition:all .28s;z-index:90;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.4rem 0 3rem}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .site-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 26px rgba(10,76,76,.12);padding:.7rem 1rem;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.15rem}
+  .site-nav a{padding:.62rem .7rem}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr;gap:1.3rem}
+  .search-box{max-width:none;margin-left:0;width:100%}
+  .filter-bar{gap:.5rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.5rem}
+  section{padding:2.4rem 0}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  .band{padding:1.8rem 1.2rem;border-radius:18px}
+  .cta{padding:1.5rem;border-radius:18px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">公厕猛民工<small>PUBLIC TOILET CREW</small></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#duty">岗位职责</a></li>
+        <li><a href="#flow">作业流程</a></li>
+        <li><a href="#jobs">招工岗位</a></li>
+        <li><a href="#grow">成长路径</a></li>
+        <li><a href="#data">服务数据</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">报名入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>让城市最不起眼的角落，<em>守得干净</em>——公厕猛民工的一线日常</h1>
+        <p class="lead">公厕猛民工，是我们对公共厕所一线保洁与运维人员的统称。早班六点开窗换气，午间高峰循环冲刷，夜里闭馆深度消杀；一面镜子、一池清水、一袋备纸，都是这份工作被看见的方式。这里记录真实岗位、作业标准与加入通道。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#jobs">查看在招岗位</a>
+          <a class="btn btn-ghost" href="#flow">了解作业流程</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="队伍概况">
+        <h2>队伍当前运行概况</h2>
+        <div class="hero-stats">
+          <div><strong>286</strong><span>在岗公厕猛民工</span></div>
+          <div><strong>174</strong><span>覆盖公共厕所点位</span></div>
+          <div><strong>16h</strong><span>主要点位开放时段</span></div>
+          <div><strong>98.2%</strong><span>月度卫生抽检达标</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="duty">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">岗位认知</span>
+        <h2>公厕猛民工做什么：一份被低估的城市基础工作</h2>
+        <p>公共厕所是城市里使用频率最高、容错率最低的公共空间之一。公厕猛民工承担的不只是“打扫”，而是环境控制、设施维护、耗材补给、秩序引导与安全巡查的组合职责。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">环境控制</span>
+          <h3>异味治理与湿度管理</h3>
+          <p>按点位客流强度执行通风、除味、地面积水清理，保持镜面无水痕、地面无湿滑、隔间无明显异味，把最容易被投诉的环节前置处理。</p>
+        </article>
+        <article class="card">
+          <span class="tag">设施维护</span>
+          <h3>器具巡检与报修跟进</h3>
+          <p>逐格检查冲水阀、感应器、门锁、灯具、扶手与水龙头，发现滴漏、松动、堵塞即时登记，按流程报修并跟踪闭环，避免小故障拖成停用。</p>
+        </article>
+        <article class="card">
+          <span class="tag">耗材补给</span>
+          <h3>纸品与清洁剂补配</h3>
+          <p>依据点位历史消耗量核定补配节奏，洗手液、卫生纸、垃圾袋、除味剂按班次盘点，既不断供，也不积压，减少浪费与二次搬运。</p>
+        </article>
+        <article class="card">
+          <span class="tag">秩序引导</span>
+          <h3>高峰分流与文明劝导</h3>
+          <p>早晚高峰和活动散场时段，在人流密集点位做引导，提示排队方向、无障碍间优先使用、禁止吸烟与乱贴乱画，减少摩擦。</p>
+        </article>
+        <article class="card">
+          <span class="tag">安全巡查</span>
+          <h3>防滑防跌倒与应急处理</h3>
+          <p>雨天与冲洗后重点铺设防滑垫、立警示牌；对老人、儿童独自使用及身体突发状况保持关注，具备基本的搀扶与联系处置能力。</p>
+        </article>
+        <article class="card">
+          <span class="tag">记录留痕</span>
+          <h3>班次台账与问题反馈</h3>
+          <p>填写巡检记录、耗材领用、报修条目与投诉处理结果，让点位的运行状况可以追溯，也为后续排班与设备更新提供依据。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="flow">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">作业标准</span>
+        <h2>一个班次怎么过：公厕猛民工的六个作业节点</h2>
+        <p>把复杂工作拆成可执行的动作，是公厕猛民工队伍稳定输出的前提。以下节点按早班至晚班的自然顺序推进，具体频次随点位客流调整。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>先看人，再看地，最后看流量</h3>
+          <p>公厕猛民工的班次不是“有空就扫”，而是按客流曲线排动作。早班开窗换气后先做一轮湿式清扫，午间高峰采用“走动式保洁”，每二十分钟循环一次关键区域，晚间闭馆前完成深度消杀与耗材盘点。</p>
+          <p>扫码巡检系统会把每个点位的停留时长、报修记录与耗材消耗汇总成日报，班长据以调整次日人力分配。遇到节庆活动、体育赛事与展会等客流突增场景，公厕猛民工可临时支援，重点保障无障碍间与亲子间的清洁频次。</p>
+          <ul class="checklist">
+            <li>开窗通风并检查照明、给水与排风是否正常</li>
+            <li>湿式清扫配合消毒液拖拭，先里后外、先高后低</li>
+            <li>高峰时段循环巡视，随时补纸、除味、擦镜</li>
+            <li>闭馆前深度清洁与设备断电检查，填写交接班记录</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1567095761054-7a02e69e5c43?auto=format&fit=crop&w=900&q=60" alt="公厕猛民工在公共厕所内进行地面清洁与消毒作业" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="jobs">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">在招岗位</span>
+        <h2>公厕猛民工招工岗位与支持条件</h2>
+        <p>以下岗位按点位类型与班次划分。点击标签可筛选，输入关键词可快速定位；点赞与收藏状态会即时保存在当前页面。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip is-active" data-filter="all">全部岗位</button>
+        <button class="chip" data-filter="早班">早班</button>
+        <button class="chip" data-filter="夜班">夜班</button>
+        <button class="chip" data-filter="无障碍">无障碍间</button>
+        <button class="chip" data-filter="零经验">零经验可做</button>
+        <div class="search-box">
+          <input type="search" id="jobSearch" placeholder="搜索岗位、班次或点位类型" aria-label="搜索公厕猛民工岗位">
+          <button id="jobSearchBtn" type="button">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="jobList">
+        <article class="card job-card" data-tags="早班 零经验">
+          <span class="tag">早班组</span>
+          <h3>社区公厕早班保洁员</h3>
+          <p>负责社区周边公共厕所的清晨清扫与开馆准备，包含通风、地面拖拭、隔间清洁与耗材补给，工作节奏稳定，适合希望白天兼顾家庭的人员。</p>
+          <div class="job-meta"><span>06:00-14:00</span><span>零经验可做</span><span>提供工作服</span></div>
+          <div class="job-actions">
+            <button class="icon-btn like-btn" type="button">👍 赞 <b>42</b></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card job-card" data-tags="夜班 零经验">
+          <span class="tag">夜班组</span>
+          <h3>交通枢纽公厕夜间值守</h3>
+          <p>在车站周边点位承担夜间清洁与秩序维护，负责闭馆消杀、设备巡检与突发情况上报，夜间补贴与交通接驳由点位统一安排。</p>
+          <div class="job-meta"><span>22:00-次日06:00</span><span>夜班补贴</span><span>双人搭档</span></div>
+          <div class="job-actions">
+            <button class="icon-btn like-btn" type="button">👍 赞 <b>63</b></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card job-card" data-tags="无障碍 早班">
+          <span class="tag">无障碍间</span>
+          <h3>无障碍间专职保洁</h3>
+          <p>专注第三卫生间与无障碍间的清洁与设施完好，重点保障扶手、紧急呼叫按钮与防滑设施可用，服务老人、儿童与行动不便人群。</p>
+          <div class="job-meta"><span>08:00-16:00</span><span>需基础巡检能力</span><span>优先录用</span></div>
+          <div class="job-actions">
+            <button class="icon-btn like-btn" type="button">👍 赞 <b>38</b></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card job-card" data-tags="早班 夜班">
+          <span class="tag">高峰支援</span>
+          <h3>商圈公厕高峰轮班</h3>
+          <p>承接商圈与展会区域的高峰保洁，按走动式保洁频次循环作业，午晚高峰投入人数加倍，适合体力较好、适应快节奏的人员。</p>
+          <div class="job-meta"><span>轮班制</span><span>高峰补贴</span><span>含餐补</span></div>
+          <div class="job-actions">
+            <button class="icon-btn like-btn" type="button">👍 赞 <b>57</b></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card job-card" data-tags="无障碍 夜班">
+          <span class="tag">设施维修</span>
+          <h3>公厕设施巡检维修员</h3>
+          <p>负责冲水阀、感应器、门锁与照明的小修小补，接收保洁员报修工单并跟进闭环，需要具备基础水电维修经验。</p>
+          <div class="job-meta"><span>08:30-17:30</span><span>工具配发</span><span>经验优先</span></div>
+          <div class="job-actions">
+            <button class="icon-btn like-btn" type="button">👍 赞 <b>29</b></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card job-card" data-tags="零经验 早班">
+          <span class="tag">带训岗位</span>
+          <h3>公厕猛民工新人带训岗</h3>
+          <p>面向新入职人员，由班长一对一带训两周，学习作业标准、消毒配比与台账填写，考核合格后分配至稳定点位。</p>
+          <div class="job-meta"><span>带训两周</span><span>零经验可做</span><span>转正后定岗</span></div>
+          <div class="job-actions">
+            <button class="icon-btn like-btn" type="button">👍 赞 <b>74</b></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配的岗位，试试更短的关键词，或点击“全部岗位”查看完整列表。</p>
+    </div>
+  </section>
+
+  <section id="grow">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">成长路径</span>
+        <h2>从新手到骨干：公厕猛民工的进阶通道</h2>
+        <p>稳定的队伍来自清晰的上升空间。我们把一线经验拆成可考核的能力项，让愿意长期做下去的人看得见路径。</p>
+      </div>
+      <div class="grid grid-2" style="margin-bottom:2rem">
+        <div>
+          <div class="timeline" aria-label="成长阶段">
+            <li>
+              <h3>新人期 · 第 1-2 周</h3>
+              <p>熟悉点位布局、工具使用与安全规范，在班长带训下完成标准动作，学会台账记录与问题上报。</p>
+            </li>
+            <li>
+              <h3>独立期 · 第 1-3 个月</h3>
+              <p>独立承担一个点位的班次作业，掌握高峰应对节奏，能够处理常见异味、堵塞与耗材短缺问题。</p>
+            </li>
+            <li>
+              <h3>骨干期 · 3-12 个月</h3>
+              <p>参与多点点位轮转，具备带训新人的能力，协助班长完成排班、耗材盘点与抽检整改。</p>
+            </li>
+            <li>
+              <h3>管理期 · 一年以上</h3>
+              <p>担任点长或片区班长，负责点位卫生达标率、投诉处理与团队稳定，参与设施改造需求提报。</p>
+            </li>
+          </div>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=900&q=60" alt="公厕猛民工团队在公共厕所进行清洁工具整理与班前沟通" loading="lazy" style="border-radius:16px;box-shadow:0 10px 28px rgba(10,76,76,.1);aspect-ratio:4/3;object-fit:cover">
+          <div class="card" style="margin-top:1.1rem">
+            <h3>能力考核的四项硬指标</h3>
+            <p>卫生抽检达标率、耗材损耗率、报修闭环时效、点位投诉数量。四项指标按月汇总，每季度公布一次，与月度奖励和岗位晋升直接关联。公厕猛民工的评优不看重资历长短，而看点位当月的实际运行表现。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="data">
+    <div class="wrap">
+      <div class="band">
+        <div class="section-head" style="margin-bottom:1.4rem">
+          <span class="kicker" style="background:rgba(255,255,255,.16);color:#ffd7b3">服务数据</span>
+          <h2 style="color:#fff">公厕猛民工队伍运行观察</h2>
+          <p style="color:#c6e4e2">数据来自日常巡检台账与月度抽检记录，反映一线运行的真实水位。</p>
+        </div>
+        <div class="grid grid-4">
+          <div>
+            <div class="num">174</div>
+            <h3>在管公厕点位</h3>
+            <p>覆盖社区、商圈、车站与公园四类场景</p>
+          </div>
+          <div>
+            <div class="num">2.6万</div>
+            <h3>月度日常巡检次数</h3>
+            <p>含早晚班交接与高峰循环巡视</p>
+          </div>
+          <div>
+            <div class="num">1.4h</div>
+            <h3>平均报修闭环时效</h3>
+            <p>小修当场解决，大修纳入次日计划</p>
+          </div>
+          <div>
+            <div class="num">98.2%</div>
+            <h3>月度卫生抽检达标率</h3>
+            <p>连续多个核查周期保持稳定水平</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于公厕猛民工岗位，你可能想问的七件事</h2>
+        <p>点击问题展开答案。若仍有疑问，可在下方报名入口留言，我们会安排专人回复。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">没有保洁经验，能做公厕猛民工吗？</button>
+        <div class="faq-a"><p>可以。新人带训岗会安排班长一对一带训两周，从工具使用、消毒配比到台账填写逐项教起。考核合格后分配至稳定点位，带训期间正常计薪。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">班次是怎么安排的？</button>
+        <div class="faq-a"><p>以早班、晚班与轮班为主，早班多为清晨至下午，晚班覆盖夜间时段。排班提前一周公布，如遇家事可与其他同事协商调班，由班长确认。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">公厕猛民工的工作强度大吗？</button>
+        <div class="faq-a"><p>强度取决于点位客流。社区点位节奏平稳，商圈与车站点位高峰集中但班次轮换。多数点位配备休息角与饮水设施，作业采用分段安排，避免长时间连续站立。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">工具、服装与防护用品怎么解决？</button>
+        <div class="faq-a"><p>工作服、手套、口罩、防滑鞋套与清洁工具由点位统一配发，消毒药剂按标准配比领用。需要更换时向班长申领，不需要个人承担费用。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">遇到突发脏污或设备故障怎么办？</button>
+        <div class="faq-a"><p>先做隔离与警示，防止他人滑倒，再按流程处理。设备故障填写报修单并拍照留档；无法当场处理的点位，由班长协调邻近点位分流使用。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">如何报名？需要准备什么材料？</button>
+        <div class="faq-a"><p>在页面下方“报名入口”填写姓名、联系电话与意向班次即可。后续会电话确认，需携带身份证明与近期健康证明到点位面试，当天可完成带训安排。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">做得好能晋升吗？</button>
+        <div class="faq-a"><p>可以。公厕猛民工有新人、独立、骨干与管理四个阶段，每季度依据卫生达标率、耗材损耗率、报修闭环时效与投诉数量评定，表现稳定者可带训新人或担任点长。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 style="margin:0 0 .6rem;font-size:1.5rem">加入公厕猛民工队伍</h2>
+          <p style="color:var(--ink-2);font-size:.96rem;margin:0 0 1rem">留下一句你的情况，我们会按点位就近安排。城市每天的第一件事和最后一件事，都有人在守着，欢迎你来。</p>
+          <form id="joinForm" novalidate>
+            <input type="text" id="jName" placeholder="姓名" aria-label="姓名" required>
+            <input type="tel" id="jPhone" placeholder="联系电话" aria-label="联系电话" required>
+            <textarea id="jMsg" placeholder="意向班次、可上岗时间、是否有相关经验" aria-label="留言"></textarea>
+            <div style="display:flex;gap:.7rem;flex-wrap:wrap;align-items:center">
+              <button class="btn btn-primary" type="submit">提交报名</button>
+              <button class="icon-btn" type="button" id="copyLink">复制本页链接</button>
+            </div>
+            <p class="form-note">提交后仅用于岗位沟通，不作其他用途。</p>
+          </form>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&q=60" alt="公厕猛民工在公共厕所入口处整理清洁设备与工具" loading="lazy" style="border-radius:16px;box-shadow:0 10px 28px rgba(10,76,76,.12);aspect-ratio:3/4;object-fit:cover;width:100%">
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>公厕猛民工</h3>
+        <p>记录公共厕所一线保洁与运维团队的真实工作现场，提供岗位信息、作业标准与成长路径，让城市里最容易被忽略的角落被看见。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#duty">岗位职责</a></li>
+          <li><a href="#flow">作业流程</a></li>
+          <li><a href="#jobs">招工岗位</a></li>
+          <li><a href="#grow">成长路径</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>报名咨询：工作日 09:00-18:00</li>
+          <li>岗位对接：按点位就近安排</li>
+          <li>反馈渠道：页面下方留言</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 公厕猛民工 · 公共厕所保洁与运维一线</span>
+      <span>城市整洁，从一次冲洗开始</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="返回顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "公厕猛民工",
+  "url": "https://example.com/gongce-mengmingong/",
+  "inLanguage": "zh-CN",
+  "description": "公厕猛民工聚焦公共厕所保洁与运维一线，介绍岗位分工、作业标准、招工渠道与发展路径。",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/gongce-mengmingong/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "公厕猛民工",
+  "description": "公共厕所保洁与运维一线团队，提供公厕保洁、设施巡检、无障碍间维护等岗位。",
+  "areaServed": "城市公共厕所点位",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "招聘咨询",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 导航锚点高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(siteNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  function highlight(){
+    var pos = window.scrollY + 140, current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 岗位筛选与搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var jobs = Array.prototype.slice.call(document.querySelectorAll('.job-card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var searchInput = document.getElementById('jobSearch');
+  var activeFilter = 'all';
+
+  function applyJobs(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    jobs.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = (card.textContent || '').toLowerCase();
+      var matchFilter = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var matchKw = !kw || text.indexOf(kw) !== -1 || tags.toLowerCase().indexOf(kw) !== -1;
+      var ok = matchFilter && matchKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyJobs();
+    });
+  });
+  document.getElementById('jobSearchBtn').addEventListener('click', function(){
+    applyJobs();
+    showToast('已按关键词筛选岗位');
+  });
+  searchInput.addEventListener('input', applyJobs);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyJobs(); }
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  jobs.forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var saveBtn = card.querySelector('.save-btn');
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var numEl = likeBtn.querySelector('b');
+        var n = parseInt(numEl.textContent, 10) || 0;
+        var liked = likeBtn.classList.toggle('liked');
+        numEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+        likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+        showToast(liked ? '已为这个岗位点赞' : '已取消点赞');
+      });
+    }
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var saved = saveBtn.classList.toggle('saved');
+        saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+        saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+        showToast(saved ? '岗位已收藏' : '已取消收藏');
+      });
+    }
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.setAttribute('aria-expanded','false');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 报名表单 ---------- */
+  document.getElementById('joinForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('jName').value.trim();
+    var phone = document.getElementById('jPhone').value.trim();
+    if(!name){ showToast('请填写姓名'); document.getElementById('jName').focus(); return; }
+    if(!/^1\d{10}$/.test(phone.replace(/[\s-]/g,''))){
+      showToast('请填写有效的 11 位手机号');
+      document.getElementById('jPhone').focus();
+      return;
+    }
+    showToast('报名信息已提交，我们会尽快联系你');
+    this.reset();
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 返回顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
